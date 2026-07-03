@@ -1,0 +1,421 @@
+case_id,lokasi_lesi,jenis_lesi_primer,warna_lesi,gatal,nyeri,durasi_keluhan_hari,sebaran,demam,riwayat_kontak_alergen,riwayat_keluarga_atopi,diagnosis
+1,punggung,papula,normal_skin_tone,berat,0,5,simetris_bilateral,1,1,0,Urtikaria
+2,lipatan_kulit,papula,merah_kecoklatan,ringan,0,74,simetris_bilateral,0,0,1,Dermatitis Atopik
+3,lipatan_kulit,skuama,coklat_kehitaman,sedang,1,33,menyebar_meluas,0,1,1,Dermatitis Atopik
+4,badan,makula,merah_keperakan,ringan,0,348,simetris_bilateral,0,0,1,Vitiligo
+5,area_genital,papula,merah,sedang,0,24,menyebar_meluas,0,0,0,Skabies
+6,lipatan_kulit,plak,normal_skin_tone,berat,0,16,lokal_terbatas,0,0,0,Tinea (Dermatofitosis)
+7,badan,vesikel,merah_kecoklatan,ringan,1,13,mengikuti_garis_saraf_dermatom,0,1,0,Herpes Zoster
+8,wajah,papula,merah,berat,0,14,simetris_bilateral,0,1,1,Dermatitis Atopik
+9,sela_jari,skuama,merah_kecoklatan,sedang,0,28,menyebar_meluas,0,0,0,Tinea (Dermatofitosis)
+10,wajah,komedo,merah,berat,1,173,lokal_terbatas,0,0,0,Akne Vulgaris
+11,badan,makula,putih_hipopigmentasi,ringan,0,85,lokal_terbatas,0,0,0,Vitiligo
+12,wajah,makula,putih_hipopigmentasi,ringan,0,255,lokal_terbatas,0,0,0,Vitiligo
+13,wajah,vesikel,merah_keperakan,tidak_ada,1,13,mengikuti_garis_saraf_dermatom,1,0,0,Herpes Zoster
+14,tangan_kaki,plak,merah_keperakan,sedang,0,290,menyebar_meluas,0,0,1,Psoriasis
+15,punggung,plak,merah_keperakan,ringan,0,150,simetris_bilateral,0,0,0,Psoriasis
+16,wajah,papula,merah,ringan,1,11,mengikuti_garis_saraf_dermatom,0,0,0,Herpes Zoster
+17,wajah,plak,merah,sedang,1,159,lokal_terbatas,0,0,1,Dermatitis Atopik
+18,area_genital,makula,putih_hipopigmentasi,ringan,0,337,menyebar_meluas,0,0,1,Vitiligo
+19,punggung,skuama,merah_keperakan,ringan,0,115,simetris_bilateral,0,1,0,Psoriasis
+20,punggung,pustula,normal_skin_tone,tidak_ada,1,188,lokal_terbatas,0,0,0,Akne Vulgaris
+21,seluruh_tubuh,pustula,merah,ringan,0,7,lokal_terbatas,0,0,0,Folikulitis
+22,lipatan_kulit,papula,merah,berat,0,15,menyebar_meluas,0,1,0,Skabies
+23,kulit_kepala,plak,merah_keperakan,ringan,0,103,simetris_bilateral,0,1,1,Psoriasis
+24,tangan_kaki,vesikel,merah,sedang,1,17,mengikuti_garis_saraf_dermatom,0,1,0,Dermatitis Kontak
+25,lipatan_kulit,skuama,merah_kecoklatan,berat,0,3,lokal_terbatas,0,0,0,Tinea (Dermatofitosis)
+26,punggung,plak,merah,berat,0,4,simetris_bilateral,1,1,0,Urtikaria
+27,wajah,komedo,merah,tidak_ada,1,14,lokal_terbatas,0,0,0,Akne Vulgaris
+28,kulit_kepala,plak,merah,ringan,0,78,lokal_terbatas,0,0,0,Psoriasis
+29,area_genital,papula,merah_kecoklatan,berat,0,10,simetris_bilateral,0,1,1,Skabies
+30,lipatan_kulit,makula,coklat_kehitaman,sedang,0,20,anular_melingkar,1,0,0,Tinea (Dermatofitosis)
+31,lipatan_kulit,vesikel,merah_kecoklatan,berat,0,23,mengikuti_garis_saraf_dermatom,0,0,0,Skabies
+32,wajah,makula,putih_hipopigmentasi,tidak_ada,0,296,simetris_bilateral,0,0,1,Vitiligo
+33,lipatan_kulit,skuama,normal_skin_tone,berat,0,73,lokal_terbatas,0,0,1,Dermatitis Atopik
+34,kulit_kepala,plak,merah_keperakan,berat,1,167,menyebar_meluas,0,0,1,Psoriasis
+35,wajah,komedo,merah,ringan,1,223,simetris_bilateral,0,0,0,Akne Vulgaris
+36,lipatan_kulit,vesikel,merah_kecoklatan,berat,0,16,menyebar_meluas,0,0,1,Skabies
+37,badan,skuama,merah,berat,1,20,lokal_terbatas,0,0,0,Herpes Zoster
+38,tangan_kaki,makula,putih_hipopigmentasi,tidak_ada,0,331,lokal_terbatas,0,0,1,Vitiligo
+39,tangan_kaki,papula,coklat_kehitaman,berat,0,3,menyebar_meluas,0,0,1,Tinea (Dermatofitosis)
+40,tangan_kaki,pustula,merah,sedang,1,1,lokal_terbatas,0,0,0,Folikulitis
+41,badan,makula,merah_kecoklatan,sedang,1,3,lokal_terbatas,1,1,1,Dermatitis Kontak
+42,badan,plak,merah,berat,0,10,lokal_terbatas,0,1,0,Urtikaria
+43,sela_jari,pustula,merah,berat,0,38,menyebar_meluas,0,0,0,Skabies
+44,badan,plak,merah,berat,0,45,lokal_terbatas,1,1,0,Dermatitis Atopik
+45,wajah,makula,merah_kecoklatan,tidak_ada,0,10,lokal_terbatas,0,0,0,Dermatitis Kontak
+46,punggung,bula,merah_kecoklatan,tidak_ada,1,15,mengikuti_garis_saraf_dermatom,0,0,0,Herpes Zoster
+47,badan,pustula,merah,ringan,0,4,lokal_terbatas,0,0,0,Folikulitis
+48,badan,vesikel,normal_skin_tone,berat,1,22,mengikuti_garis_saraf_dermatom,0,1,0,Herpes Zoster
+49,sela_jari,makula,merah_kecoklatan,ringan,0,3,anular_melingkar,0,0,1,Tinea (Dermatofitosis)
+50,wajah,makula,putih_hipopigmentasi,ringan,0,336,lokal_terbatas,0,0,0,Vitiligo
+51,wajah,makula,normal_skin_tone,tidak_ada,0,365,simetris_bilateral,0,0,0,Vitiligo
+52,tangan_kaki,skuama,merah_keperakan,berat,0,199,lokal_terbatas,0,1,0,Psoriasis
+53,wajah,papula,merah_kecoklatan,ringan,0,241,lokal_terbatas,1,0,1,Akne Vulgaris
+54,tangan_kaki,makula,putih_hipopigmentasi,tidak_ada,0,365,lokal_terbatas,0,0,1,Vitiligo
+55,badan,vesikel,coklat_kehitaman,ringan,0,3,anular_melingkar,0,0,0,Tinea (Dermatofitosis)
+56,seluruh_tubuh,papula,normal_skin_tone,berat,1,1,simetris_bilateral,0,1,0,Urtikaria
+57,punggung,papula,merah,ringan,1,7,lokal_terbatas,0,1,1,Folikulitis
+58,area_genital,makula,putih_hipopigmentasi,tidak_ada,0,238,simetris_bilateral,0,0,0,Vitiligo
+59,wajah,pustula,merah_kecoklatan,berat,1,9,mengikuti_garis_saraf_dermatom,1,0,0,Herpes Zoster
+60,wajah,papula,normal_skin_tone,ringan,0,3,lokal_terbatas,0,0,1,Dermatitis Atopik
+61,wajah,vesikel,merah_kecoklatan,berat,0,17,simetris_bilateral,0,1,1,Dermatitis Atopik
+62,wajah,pustula,merah_kecoklatan,ringan,0,200,simetris_bilateral,0,1,0,Akne Vulgaris
+63,kulit_kepala,pustula,merah,ringan,0,11,simetris_bilateral,0,0,0,Folikulitis
+64,kulit_kepala,makula,putih_hipopigmentasi,ringan,0,294,lokal_terbatas,0,0,0,Vitiligo
+65,kulit_kepala,pustula,merah,berat,1,18,lokal_terbatas,0,0,0,Folikulitis
+66,lipatan_kulit,papula,merah,berat,0,17,lokal_terbatas,0,1,0,Skabies
+67,badan,makula,putih_hipopigmentasi,tidak_ada,0,124,simetris_bilateral,0,0,0,Vitiligo
+68,lipatan_kulit,plak,normal_skin_tone,berat,0,3,lokal_terbatas,0,0,1,Dermatitis Atopik
+69,dada,bula,merah,tidak_ada,1,13,mengikuti_garis_saraf_dermatom,1,0,0,Herpes Zoster
+70,tangan_kaki,vesikel,merah,tidak_ada,0,6,menyebar_meluas,0,1,0,Dermatitis Kontak
+71,lipatan_kulit,papula,merah_kecoklatan,berat,0,7,lokal_terbatas,0,0,0,Tinea (Dermatofitosis)
+72,seluruh_tubuh,papula,merah,ringan,0,128,lokal_terbatas,0,0,1,Dermatitis Atopik
+73,badan,makula,putih_hipopigmentasi,tidak_ada,0,287,lokal_terbatas,0,0,0,Vitiligo
+74,wajah,bula,merah,berat,1,8,lokal_terbatas,1,0,0,Herpes Zoster
+75,badan,plak,merah,sedang,0,6,menyebar_meluas,0,1,0,Urtikaria
+76,lipatan_kulit,skuama,merah_kecoklatan,berat,0,80,simetris_bilateral,0,0,0,Dermatitis Atopik
+77,tangan_kaki,nodul,merah,sedang,0,5,menyebar_meluas,0,0,0,Dermatitis Kontak
+78,kulit_kepala,pustula,merah,berat,1,18,simetris_bilateral,0,0,0,Folikulitis
+79,punggung,papula,normal_skin_tone,tidak_ada,1,88,lokal_terbatas,0,0,1,Akne Vulgaris
+80,badan,makula,merah,tidak_ada,0,91,lokal_terbatas,0,0,1,Vitiligo
+81,lipatan_kulit,papula,merah,ringan,0,30,anular_melingkar,0,0,0,Tinea (Dermatofitosis)
+82,sela_jari,papula,merah,ringan,1,28,lokal_terbatas,0,0,0,Tinea (Dermatofitosis)
+83,lipatan_kulit,papula,merah_kecoklatan,sedang,0,9,lokal_terbatas,0,1,0,Dermatitis Kontak
+84,badan,makula,putih_hipopigmentasi,tidak_ada,0,254,lokal_terbatas,0,0,1,Vitiligo
+85,dada,vesikel,merah_kecoklatan,berat,1,14,mengikuti_garis_saraf_dermatom,1,0,1,Herpes Zoster
+86,dada,makula,merah,ringan,0,198,lokal_terbatas,0,0,0,Akne Vulgaris
+87,dada,papula,merah,tidak_ada,1,16,lokal_terbatas,0,0,0,Folikulitis
+88,wajah,vesikel,merah,sedang,0,2,menyebar_meluas,0,0,0,Dermatitis Kontak
+89,tangan_kaki,makula,merah,sedang,0,6,simetris_bilateral,0,0,0,Urtikaria
+90,badan,makula,merah_kecoklatan,ringan,0,11,anular_melingkar,1,0,0,Tinea (Dermatofitosis)
+91,wajah,papula,merah,berat,0,37,simetris_bilateral,0,0,0,Dermatitis Atopik
+92,kulit_kepala,skuama,merah,berat,0,9,anular_melingkar,0,1,0,Tinea (Dermatofitosis)
+93,wajah,skuama,merah_keperakan,ringan,1,34,simetris_bilateral,1,0,0,Dermatitis Atopik
+94,badan,nodul,merah,ringan,1,5,simetris_bilateral,0,0,0,Folikulitis
+95,area_genital,pustula,merah,ringan,1,11,lokal_terbatas,0,0,0,Folikulitis
+96,area_genital,bula,merah,sedang,1,6,menyebar_meluas,0,0,0,Folikulitis
+97,lipatan_kulit,papula,merah,ringan,1,24,anular_melingkar,0,0,0,Tinea (Dermatofitosis)
+98,wajah,vesikel,merah,tidak_ada,0,37,simetris_bilateral,0,0,1,Dermatitis Atopik
+99,badan,plak,merah_kecoklatan,ringan,0,4,simetris_bilateral,0,1,0,Urtikaria
+100,wajah,pustula,merah,tidak_ada,0,136,simetris_bilateral,0,1,1,Akne Vulgaris
+101,lipatan_kulit,plak,merah,sedang,1,38,lokal_terbatas,0,0,1,Dermatitis Atopik
+102,tangan_kaki,papula,merah,berat,0,1,simetris_bilateral,0,0,1,Urtikaria
+103,seluruh_tubuh,plak,merah,berat,0,1,lokal_terbatas,0,0,0,Urtikaria
+104,lipatan_kulit,papula,merah,berat,0,74,simetris_bilateral,0,1,1,Dermatitis Atopik
+105,punggung,plak,merah,ringan,0,227,simetris_bilateral,0,0,0,Psoriasis
+106,sela_jari,vesikel,merah,berat,0,22,menyebar_meluas,0,1,0,Skabies
+107,kulit_kepala,papula,merah_kecoklatan,sedang,0,9,lokal_terbatas,0,0,0,Tinea (Dermatofitosis)
+108,kulit_kepala,pustula,merah,sedang,0,1,lokal_terbatas,0,0,0,Folikulitis
+109,badan,makula,merah,berat,0,17,menyebar_meluas,1,0,0,Tinea (Dermatofitosis)
+110,badan,plak,merah_keperakan,sedang,0,191,simetris_bilateral,0,0,0,Psoriasis
+111,wajah,papula,merah,berat,0,3,menyebar_meluas,0,1,0,Urtikaria
+112,wajah,pustula,merah,ringan,0,191,lokal_terbatas,0,0,0,Akne Vulgaris
+113,wajah,papula,normal_skin_tone,berat,1,5,simetris_bilateral,0,0,1,Urtikaria
+114,tangan_kaki,skuama,merah_keperakan,tidak_ada,1,172,simetris_bilateral,0,0,1,Psoriasis
+115,sela_jari,makula,coklat_kehitaman,berat,0,3,lokal_terbatas,0,0,0,Tinea (Dermatofitosis)
+116,punggung,bula,merah_kecoklatan,berat,1,8,mengikuti_garis_saraf_dermatom,0,0,1,Herpes Zoster
+117,wajah,plak,normal_skin_tone,berat,0,1,menyebar_meluas,0,1,0,Urtikaria
+118,tangan_kaki,makula,putih_hipopigmentasi,tidak_ada,1,257,lokal_terbatas,0,1,0,Vitiligo
+119,sela_jari,papula,merah,berat,0,46,menyebar_meluas,0,0,0,Skabies
+120,dada,makula,merah,tidak_ada,1,133,lokal_terbatas,0,0,0,Vitiligo
+121,wajah,papula,merah,ringan,1,103,menyebar_meluas,0,0,1,Akne Vulgaris
+122,wajah,plak,merah_keperakan,sedang,1,259,lokal_terbatas,0,0,1,Psoriasis
+123,wajah,skuama,merah,berat,0,26,lokal_terbatas,1,1,0,Dermatitis Atopik
+124,dada,pustula,merah,ringan,0,29,lokal_terbatas,0,0,0,Akne Vulgaris
+125,dada,skuama,merah_kecoklatan,sedang,0,7,lokal_terbatas,1,0,0,Tinea (Dermatofitosis)
+126,badan,makula,merah,tidak_ada,0,208,menyebar_meluas,0,0,1,Vitiligo
+127,tangan_kaki,papula,merah,tidak_ada,1,15,lokal_terbatas,0,1,0,Folikulitis
+128,area_genital,pustula,putih_hipopigmentasi,berat,0,3,lokal_terbatas,0,0,1,Skabies
+129,tangan_kaki,papula,merah_kecoklatan,sedang,0,7,menyebar_meluas,0,1,0,Dermatitis Kontak
+130,area_genital,makula,coklat_kehitaman,tidak_ada,0,29,mengikuti_garis_saraf_dermatom,0,0,1,Tinea (Dermatofitosis)
+131,lipatan_kulit,makula,merah,ringan,0,3,menyebar_meluas,0,0,1,Tinea (Dermatofitosis)
+132,tangan_kaki,makula,merah_kecoklatan,sedang,0,4,lokal_terbatas,0,1,1,Dermatitis Kontak
+133,punggung,papula,merah,sedang,1,6,menyebar_meluas,0,0,0,Folikulitis
+134,tangan_kaki,plak,coklat_kehitaman,sedang,0,158,menyebar_meluas,0,0,1,Psoriasis
+135,badan,bula,merah,sedang,1,2,lokal_terbatas,1,0,0,Herpes Zoster
+136,wajah,plak,merah_kecoklatan,berat,1,36,lokal_terbatas,0,1,1,Dermatitis Atopik
+137,badan,papula,merah,sedang,0,7,lokal_terbatas,0,1,1,Dermatitis Kontak
+138,punggung,komedo,merah,tidak_ada,1,80,lokal_terbatas,1,1,0,Akne Vulgaris
+139,kulit_kepala,makula,merah_keperakan,sedang,0,285,simetris_bilateral,0,0,0,Psoriasis
+140,wajah,komedo,merah,sedang,1,129,simetris_bilateral,0,1,1,Akne Vulgaris
+141,wajah,nodul,merah,tidak_ada,0,96,lokal_terbatas,0,0,0,Akne Vulgaris
+142,sela_jari,papula,merah,ringan,0,8,menyebar_meluas,0,0,0,Skabies
+143,tangan_kaki,papula,merah,sedang,1,66,lokal_terbatas,0,0,1,Dermatitis Atopik
+144,tangan_kaki,plak,merah_keperakan,sedang,0,175,lokal_terbatas,0,0,1,Psoriasis
+145,seluruh_tubuh,bula,normal_skin_tone,berat,1,6,lokal_terbatas,1,0,1,Herpes Zoster
+146,wajah,vesikel,normal_skin_tone,berat,1,9,anular_melingkar,1,0,0,Herpes Zoster
+147,kulit_kepala,bula,merah_keperakan,sedang,0,228,menyebar_meluas,0,0,1,Psoriasis
+148,lipatan_kulit,plak,merah_kecoklatan,tidak_ada,0,127,menyebar_meluas,0,0,0,Dermatitis Atopik
+149,punggung,komedo,merah_kecoklatan,sedang,1,83,lokal_terbatas,0,0,1,Akne Vulgaris
+150,tangan_kaki,makula,putih_hipopigmentasi,tidak_ada,0,248,menyebar_meluas,0,0,0,Vitiligo
+151,badan,papula,merah,berat,0,4,menyebar_meluas,0,1,1,Urtikaria
+152,tangan_kaki,papula,merah,sedang,0,17,menyebar_meluas,1,0,0,Folikulitis
+153,wajah,komedo,normal_skin_tone,sedang,0,200,lokal_terbatas,0,0,0,Akne Vulgaris
+154,punggung,plak,merah,berat,1,8,simetris_bilateral,0,1,0,Dermatitis Kontak
+155,kulit_kepala,papula,merah,sedang,0,9,lokal_terbatas,0,0,0,Tinea (Dermatofitosis)
+156,sela_jari,papula,putih_hipopigmentasi,sedang,0,30,menyebar_meluas,0,0,0,Skabies
+157,punggung,pustula,coklat_kehitaman,tidak_ada,0,42,menyebar_meluas,0,1,1,Akne Vulgaris
+158,tangan_kaki,papula,normal_skin_tone,berat,1,5,simetris_bilateral,0,0,1,Urtikaria
+159,badan,makula,merah,sedang,1,12,simetris_bilateral,0,1,1,Dermatitis Kontak
+160,wajah,skuama,merah,sedang,1,3,simetris_bilateral,0,0,1,Dermatitis Atopik
+161,wajah,makula,putih_hipopigmentasi,tidak_ada,0,270,simetris_bilateral,0,0,0,Vitiligo
+162,lipatan_kulit,papula,merah,ringan,0,8,simetris_bilateral,1,1,1,Skabies
+163,tangan_kaki,nodul,normal_skin_tone,ringan,0,165,lokal_terbatas,0,0,0,Akne Vulgaris
+164,badan,komedo,merah_kecoklatan,sedang,0,2,simetris_bilateral,1,1,0,Urtikaria
+165,punggung,vesikel,merah,ringan,1,14,mengikuti_garis_saraf_dermatom,1,0,0,Herpes Zoster
+166,punggung,papula,normal_skin_tone,tidak_ada,1,179,mengikuti_garis_saraf_dermatom,0,0,0,Akne Vulgaris
+167,area_genital,makula,putih_hipopigmentasi,tidak_ada,0,365,lokal_terbatas,1,1,0,Vitiligo
+168,area_genital,pustula,merah,tidak_ada,0,28,lokal_terbatas,0,0,0,Folikulitis
+169,lipatan_kulit,vesikel,merah,berat,0,1,menyebar_meluas,0,1,1,Dermatitis Kontak
+170,badan,makula,merah,berat,0,37,lokal_terbatas,0,0,0,Tinea (Dermatofitosis)
+171,kulit_kepala,plak,merah,ringan,0,153,lokal_terbatas,0,0,1,Psoriasis
+172,area_genital,papula,merah_kecoklatan,sedang,0,11,lokal_terbatas,0,0,0,Skabies
+173,tangan_kaki,makula,merah_kecoklatan,berat,1,41,anular_melingkar,0,0,1,Tinea (Dermatofitosis)
+174,seluruh_tubuh,skuama,merah,sedang,0,15,simetris_bilateral,0,0,0,Urtikaria
+175,tangan_kaki,pustula,merah,ringan,0,24,lokal_terbatas,0,1,0,Skabies
+176,badan,vesikel,merah,sedang,0,16,lokal_terbatas,0,1,1,Dermatitis Kontak
+177,lipatan_kulit,plak,normal_skin_tone,berat,1,3,menyebar_meluas,0,1,1,Dermatitis Atopik
+178,sela_jari,papula,merah,berat,0,65,simetris_bilateral,0,0,1,Dermatitis Atopik
+179,kulit_kepala,pustula,coklat_kehitaman,berat,1,10,lokal_terbatas,0,0,1,Folikulitis
+180,sela_jari,papula,merah,sedang,1,23,simetris_bilateral,0,0,0,Skabies
+181,lipatan_kulit,plak,normal_skin_tone,sedang,0,4,menyebar_meluas,0,0,1,Dermatitis Atopik
+182,wajah,vesikel,normal_skin_tone,berat,0,65,simetris_bilateral,0,1,1,Dermatitis Atopik
+183,sela_jari,vesikel,merah,ringan,0,34,menyebar_meluas,0,0,0,Skabies
+184,punggung,papula,merah,sedang,1,176,lokal_terbatas,0,0,0,Akne Vulgaris
+185,kulit_kepala,papula,merah_kecoklatan,sedang,0,20,menyebar_meluas,0,0,0,Skabies
+186,seluruh_tubuh,plak,merah,berat,0,8,lokal_terbatas,0,1,0,Urtikaria
+187,lipatan_kulit,makula,normal_skin_tone,sedang,0,47,simetris_bilateral,0,0,1,Dermatitis Atopik
+188,wajah,pustula,merah_kecoklatan,tidak_ada,0,17,mengikuti_garis_saraf_dermatom,0,0,0,Herpes Zoster
+189,sela_jari,plak,merah_keperakan,berat,0,339,simetris_bilateral,0,0,0,Psoriasis
+190,badan,bula,merah,ringan,1,9,simetris_bilateral,1,0,0,Folikulitis
+191,wajah,plak,merah_keperakan,berat,0,5,lokal_terbatas,1,0,1,Urtikaria
+192,lipatan_kulit,papula,merah_kecoklatan,berat,0,121,simetris_bilateral,0,0,1,Dermatitis Atopik
+193,punggung,papula,merah,sedang,0,223,lokal_terbatas,0,0,0,Akne Vulgaris
+194,wajah,komedo,normal_skin_tone,tidak_ada,1,51,lokal_terbatas,1,0,0,Akne Vulgaris
+195,kulit_kepala,pustula,merah,sedang,1,19,mengikuti_garis_saraf_dermatom,0,0,0,Folikulitis
+196,dada,pustula,normal_skin_tone,tidak_ada,1,206,lokal_terbatas,0,0,1,Akne Vulgaris
+197,wajah,makula,putih_hipopigmentasi,tidak_ada,0,187,simetris_bilateral,0,0,0,Vitiligo
+198,lipatan_kulit,makula,normal_skin_tone,berat,1,2,simetris_bilateral,0,1,0,Dermatitis Kontak
+199,badan,plak,merah_keperakan,berat,0,145,menyebar_meluas,0,1,0,Psoriasis
+200,wajah,papula,merah,sedang,0,1,menyebar_meluas,0,1,1,Urtikaria
+201,area_genital,makula,putih_hipopigmentasi,tidak_ada,1,192,simetris_bilateral,0,0,0,Vitiligo
+202,badan,papula,merah,berat,0,10,simetris_bilateral,0,0,0,Folikulitis
+203,tangan_kaki,vesikel,merah_keperakan,berat,0,21,lokal_terbatas,0,1,0,Skabies
+204,punggung,papula,merah,tidak_ada,1,2,menyebar_meluas,0,1,1,Folikulitis
+205,badan,plak,merah,sedang,0,2,simetris_bilateral,0,1,0,Urtikaria
+206,tangan_kaki,papula,merah_kecoklatan,tidak_ada,0,8,menyebar_meluas,1,1,1,Urtikaria
+207,dada,bula,merah,berat,0,5,mengikuti_garis_saraf_dermatom,1,0,0,Herpes Zoster
+208,badan,pustula,merah,ringan,0,14,lokal_terbatas,0,0,0,Folikulitis
+209,punggung,pustula,merah,tidak_ada,1,12,mengikuti_garis_saraf_dermatom,0,0,0,Herpes Zoster
+210,punggung,pustula,merah,tidak_ada,0,14,lokal_terbatas,0,0,0,Akne Vulgaris
+211,sela_jari,papula,merah_kecoklatan,sedang,0,28,menyebar_meluas,0,1,0,Skabies
+212,area_terbuka_terpapar_matahari,vesikel,merah,sedang,0,8,anular_melingkar,0,1,0,Dermatitis Kontak
+213,wajah,bula,merah,ringan,1,11,mengikuti_garis_saraf_dermatom,1,0,1,Herpes Zoster
+214,punggung,komedo,merah,ringan,1,52,simetris_bilateral,0,0,1,Akne Vulgaris
+215,tangan_kaki,makula,merah,sedang,1,16,menyebar_meluas,0,1,0,Dermatitis Kontak
+216,lipatan_kulit,vesikel,merah_kecoklatan,sedang,1,11,menyebar_meluas,0,0,0,Skabies
+217,punggung,vesikel,normal_skin_tone,ringan,1,13,lokal_terbatas,1,0,1,Herpes Zoster
+218,seluruh_tubuh,papula,merah,berat,1,12,menyebar_meluas,1,0,1,Urtikaria
+219,badan,makula,putih_hipopigmentasi,tidak_ada,0,287,menyebar_meluas,0,0,1,Vitiligo
+220,area_terbuka_terpapar_matahari,makula,merah,ringan,1,11,menyebar_meluas,1,1,0,Dermatitis Kontak
+221,sela_jari,papula,merah_kecoklatan,tidak_ada,1,3,lokal_terbatas,0,1,0,Tinea (Dermatofitosis)
+222,punggung,plak,normal_skin_tone,berat,1,130,simetris_bilateral,0,0,1,Psoriasis
+223,sela_jari,papula,merah,sedang,0,13,menyebar_meluas,0,1,0,Skabies
+224,wajah,plak,merah,sedang,0,2,simetris_bilateral,0,1,1,Urtikaria
+225,seluruh_tubuh,plak,merah,berat,0,7,menyebar_meluas,0,0,1,Urtikaria
+226,wajah,pustula,normal_skin_tone,ringan,1,14,simetris_bilateral,1,1,0,Akne Vulgaris
+227,lipatan_kulit,plak,merah_kecoklatan,ringan,1,102,simetris_bilateral,0,1,1,Dermatitis Atopik
+228,area_genital,pustula,putih_hipopigmentasi,sedang,1,5,lokal_terbatas,0,0,0,Folikulitis
+229,lipatan_kulit,skuama,merah,sedang,0,92,simetris_bilateral,0,1,1,Dermatitis Atopik
+230,seluruh_tubuh,papula,merah,sedang,0,49,lokal_terbatas,0,1,1,Dermatitis Atopik
+231,badan,papula,merah,berat,0,10,menyebar_meluas,1,1,0,Urtikaria
+232,punggung,komedo,merah_kecoklatan,tidak_ada,1,135,simetris_bilateral,0,0,0,Akne Vulgaris
+233,wajah,makula,putih_hipopigmentasi,ringan,0,243,lokal_terbatas,0,0,1,Vitiligo
+234,tangan_kaki,papula,merah,sedang,0,13,menyebar_meluas,0,1,0,Dermatitis Kontak
+235,punggung,papula,merah,ringan,1,18,menyebar_meluas,0,0,0,Folikulitis
+236,dada,komedo,merah,ringan,1,144,menyebar_meluas,0,0,0,Akne Vulgaris
+237,sela_jari,papula,coklat_kehitaman,berat,0,32,lokal_terbatas,0,0,1,Tinea (Dermatofitosis)
+238,badan,skuama,merah_keperakan,ringan,0,214,simetris_bilateral,0,0,0,Psoriasis
+239,wajah,makula,putih_hipopigmentasi,sedang,1,271,menyebar_meluas,0,0,0,Vitiligo
+240,wajah,pustula,merah,sedang,1,3,mengikuti_garis_saraf_dermatom,1,0,0,Herpes Zoster
+241,lipatan_kulit,papula,merah,berat,0,139,simetris_bilateral,1,1,1,Dermatitis Atopik
+242,badan,papula,merah,sedang,0,17,mengikuti_garis_saraf_dermatom,0,1,0,Dermatitis Kontak
+243,tangan_kaki,makula,merah,sedang,0,7,menyebar_meluas,0,0,1,Dermatitis Kontak
+244,badan,vesikel,merah_kecoklatan,sedang,0,8,simetris_bilateral,1,0,0,Herpes Zoster
+245,kulit_kepala,makula,merah_kecoklatan,berat,0,8,anular_melingkar,0,0,1,Tinea (Dermatofitosis)
+246,tangan_kaki,plak,merah,berat,0,5,menyebar_meluas,0,1,0,Urtikaria
+247,sela_jari,papula,merah,berat,0,41,lokal_terbatas,0,0,0,Skabies
+248,sela_jari,plak,merah,berat,1,19,simetris_bilateral,0,0,0,Skabies
+249,wajah,papula,normal_skin_tone,tidak_ada,1,112,simetris_bilateral,0,0,0,Akne Vulgaris
+250,tangan_kaki,nodul,merah,berat,1,18,lokal_terbatas,0,0,1,Folikulitis
+251,sela_jari,papula,merah_kecoklatan,berat,1,28,menyebar_meluas,0,0,1,Skabies
+252,wajah,plak,merah,berat,0,8,menyebar_meluas,0,1,1,Urtikaria
+253,tangan_kaki,papula,merah_kecoklatan,sedang,0,1,lokal_terbatas,1,1,1,Dermatitis Kontak
+254,tangan_kaki,papula,merah,berat,1,26,lokal_terbatas,0,1,0,Skabies
+255,badan,pustula,merah,tidak_ada,0,19,lokal_terbatas,0,0,1,Folikulitis
+256,kulit_kepala,skuama,merah,sedang,0,91,simetris_bilateral,0,0,0,Psoriasis
+257,tangan_kaki,plak,merah_keperakan,sedang,0,184,lokal_terbatas,0,0,1,Psoriasis
+258,badan,papula,merah,tidak_ada,1,13,simetris_bilateral,0,0,1,Folikulitis
+259,area_genital,plak,merah,berat,0,191,lokal_terbatas,0,0,0,Psoriasis
+260,lipatan_kulit,vesikel,merah,sedang,0,63,mengikuti_garis_saraf_dermatom,1,0,1,Dermatitis Atopik
+261,tangan_kaki,plak,merah,berat,1,13,lokal_terbatas,1,0,0,Folikulitis
+262,badan,plak,merah,berat,0,1,menyebar_meluas,0,0,1,Urtikaria
+263,wajah,makula,putih_hipopigmentasi,tidak_ada,0,160,lokal_terbatas,0,0,0,Vitiligo
+264,tangan_kaki,pustula,merah_kecoklatan,ringan,1,16,simetris_bilateral,0,1,0,Folikulitis
+265,punggung,plak,merah,sedang,0,2,lokal_terbatas,1,0,1,Urtikaria
+266,kulit_kepala,papula,merah,sedang,1,11,lokal_terbatas,0,0,0,Folikulitis
+267,wajah,vesikel,merah,tidak_ada,1,98,lokal_terbatas,0,0,0,Akne Vulgaris
+268,punggung,skuama,merah,sedang,0,3,lokal_terbatas,0,0,0,Tinea (Dermatofitosis)
+269,sela_jari,pustula,merah_kecoklatan,ringan,1,14,lokal_terbatas,0,0,1,Skabies
+270,seluruh_tubuh,plak,merah,berat,0,4,mengikuti_garis_saraf_dermatom,1,1,0,Urtikaria
+271,badan,papula,putih_hipopigmentasi,sedang,0,16,simetris_bilateral,0,1,1,Dermatitis Kontak
+272,lipatan_kulit,papula,merah,sedang,0,4,anular_melingkar,1,0,0,Tinea (Dermatofitosis)
+273,badan,pustula,merah_kecoklatan,sedang,1,8,lokal_terbatas,0,0,0,Herpes Zoster
+274,tangan_kaki,makula,coklat_kehitaman,tidak_ada,0,253,lokal_terbatas,0,0,0,Vitiligo
+275,badan,papula,merah,berat,0,4,lokal_terbatas,0,1,1,Tinea (Dermatofitosis)
+276,badan,vesikel,merah,ringan,0,8,lokal_terbatas,0,1,1,Dermatitis Kontak
+277,tangan_kaki,plak,merah_keperakan,ringan,1,262,simetris_bilateral,0,0,0,Psoriasis
+278,badan,plak,merah,berat,0,8,simetris_bilateral,0,1,0,Urtikaria
+279,tangan_kaki,papula,coklat_kehitaman,berat,0,1,menyebar_meluas,1,1,1,Dermatitis Kontak
+280,wajah,plak,merah_kecoklatan,tidak_ada,0,44,menyebar_meluas,0,0,1,Akne Vulgaris
+281,kulit_kepala,plak,merah_keperakan,sedang,0,47,simetris_bilateral,1,0,0,Psoriasis
+282,badan,pustula,normal_skin_tone,berat,0,10,lokal_terbatas,1,0,0,Herpes Zoster
+283,wajah,vesikel,merah,sedang,1,16,mengikuti_garis_saraf_dermatom,0,0,0,Herpes Zoster
+284,badan,bula,merah_kecoklatan,sedang,1,7,mengikuti_garis_saraf_dermatom,1,0,1,Herpes Zoster
+285,area_terbuka_terpapar_matahari,makula,merah,berat,0,1,lokal_terbatas,0,1,0,Dermatitis Kontak
+286,badan,vesikel,coklat_kehitaman,sedang,0,5,mengikuti_garis_saraf_dermatom,0,0,0,Herpes Zoster
+287,tangan_kaki,papula,normal_skin_tone,ringan,1,3,simetris_bilateral,0,1,0,Dermatitis Atopik
+288,lipatan_kulit,makula,merah,sedang,0,16,anular_melingkar,0,0,1,Tinea (Dermatofitosis)
+289,tangan_kaki,papula,merah,berat,0,6,menyebar_meluas,0,0,0,Urtikaria
+290,tangan_kaki,makula,putih_hipopigmentasi,tidak_ada,0,261,menyebar_meluas,0,1,0,Vitiligo
+291,wajah,makula,putih_hipopigmentasi,ringan,0,288,menyebar_meluas,0,0,0,Vitiligo
+292,kulit_kepala,papula,merah,sedang,1,198,simetris_bilateral,0,0,1,Psoriasis
+293,wajah,makula,merah_kecoklatan,berat,0,11,menyebar_meluas,0,1,0,Dermatitis Kontak
+294,tangan_kaki,makula,putih_hipopigmentasi,tidak_ada,0,30,menyebar_meluas,0,0,1,Vitiligo
+295,punggung,skuama,putih_hipopigmentasi,berat,0,37,anular_melingkar,0,0,0,Tinea (Dermatofitosis)
+296,lipatan_kulit,plak,merah_kecoklatan,berat,0,17,anular_melingkar,1,0,0,Tinea (Dermatofitosis)
+297,tangan_kaki,papula,merah,sedang,0,4,simetris_bilateral,0,0,0,Folikulitis
+298,seluruh_tubuh,makula,putih_hipopigmentasi,ringan,0,310,lokal_terbatas,0,0,1,Vitiligo
+299,badan,makula,putih_hipopigmentasi,tidak_ada,0,290,lokal_terbatas,0,0,1,Vitiligo
+300,badan,papula,merah,ringan,0,15,menyebar_meluas,1,0,0,Urtikaria
+301,seluruh_tubuh,papula,merah,sedang,1,1,simetris_bilateral,0,1,0,Urtikaria
+302,tangan_kaki,papula,merah,sedang,1,319,menyebar_meluas,0,1,0,Psoriasis
+303,punggung,pustula,merah,ringan,1,7,lokal_terbatas,0,0,0,Folikulitis
+304,punggung,plak,merah_keperakan,sedang,0,216,lokal_terbatas,0,1,1,Psoriasis
+305,badan,papula,merah,berat,0,3,menyebar_meluas,0,0,0,Urtikaria
+306,sela_jari,pustula,merah,berat,0,3,simetris_bilateral,1,1,0,Skabies
+307,seluruh_tubuh,papula,putih_hipopigmentasi,tidak_ada,0,71,simetris_bilateral,0,0,1,Dermatitis Atopik
+308,dada,vesikel,merah_kecoklatan,sedang,1,11,mengikuti_garis_saraf_dermatom,0,1,0,Herpes Zoster
+309,lipatan_kulit,papula,merah,sedang,0,39,lokal_terbatas,0,0,0,Skabies
+310,tangan_kaki,skuama,merah_keperakan,berat,1,50,lokal_terbatas,0,0,0,Psoriasis
+311,kulit_kepala,skuama,merah_keperakan,sedang,0,331,lokal_terbatas,0,0,0,Psoriasis
+312,area_terbuka_terpapar_matahari,makula,merah,berat,1,2,lokal_terbatas,0,1,0,Dermatitis Kontak
+313,dada,pustula,merah,ringan,1,9,menyebar_meluas,0,0,0,Herpes Zoster
+314,kulit_kepala,makula,merah,sedang,0,3,menyebar_meluas,0,0,0,Tinea (Dermatofitosis)
+315,wajah,vesikel,putih_hipopigmentasi,tidak_ada,1,8,mengikuti_garis_saraf_dermatom,1,0,0,Herpes Zoster
+316,sela_jari,papula,merah,berat,0,14,menyebar_meluas,0,0,0,Skabies
+317,wajah,komedo,normal_skin_tone,ringan,0,178,lokal_terbatas,0,0,0,Akne Vulgaris
+318,wajah,skuama,merah_kecoklatan,berat,0,68,simetris_bilateral,0,0,1,Dermatitis Atopik
+319,wajah,pustula,merah,ringan,1,16,mengikuti_garis_saraf_dermatom,1,0,0,Herpes Zoster
+320,badan,vesikel,merah,berat,1,14,mengikuti_garis_saraf_dermatom,0,0,0,Herpes Zoster
+321,tangan_kaki,papula,merah_kecoklatan,ringan,0,6,simetris_bilateral,0,1,0,Dermatitis Kontak
+322,tangan_kaki,makula,merah,berat,0,1,menyebar_meluas,0,0,1,Urtikaria
+323,kulit_kepala,pustula,merah,berat,0,12,lokal_terbatas,0,0,0,Folikulitis
+324,tangan_kaki,vesikel,merah,berat,0,5,simetris_bilateral,1,0,0,Dermatitis Kontak
+325,kulit_kepala,nodul,merah,sedang,0,10,lokal_terbatas,0,0,0,Folikulitis
+326,wajah,pustula,normal_skin_tone,ringan,1,14,menyebar_meluas,1,0,0,Akne Vulgaris
+327,wajah,papula,normal_skin_tone,berat,0,69,simetris_bilateral,0,0,1,Dermatitis Atopik
+328,kulit_kepala,skuama,merah_keperakan,ringan,1,165,simetris_bilateral,0,0,1,Psoriasis
+329,tangan_kaki,papula,merah,berat,0,24,lokal_terbatas,1,0,1,Skabies
+330,area_terbuka_terpapar_matahari,makula,merah,ringan,0,1,mengikuti_garis_saraf_dermatom,0,1,0,Dermatitis Kontak
+331,wajah,plak,merah_kecoklatan,sedang,0,1,menyebar_meluas,0,1,0,Urtikaria
+332,tangan_kaki,papula,merah_kecoklatan,berat,0,11,menyebar_meluas,0,1,0,Tinea (Dermatofitosis)
+333,wajah,plak,merah,ringan,0,21,menyebar_meluas,1,1,0,Dermatitis Atopik
+334,kulit_kepala,makula,merah,sedang,0,27,anular_melingkar,0,0,0,Tinea (Dermatofitosis)
+335,lipatan_kulit,makula,merah_kecoklatan,sedang,0,19,menyebar_meluas,0,0,0,Tinea (Dermatofitosis)
+336,punggung,plak,merah_keperakan,ringan,0,74,simetris_bilateral,0,0,1,Psoriasis
+337,tangan_kaki,plak,merah_kecoklatan,berat,1,2,lokal_terbatas,0,1,0,Dermatitis Kontak
+338,wajah,plak,merah,berat,0,40,simetris_bilateral,0,0,1,Dermatitis Atopik
+339,wajah,vesikel,normal_skin_tone,berat,0,1,mengikuti_garis_saraf_dermatom,0,1,0,Dermatitis Kontak
+340,area_genital,vesikel,merah,sedang,0,24,anular_melingkar,0,1,0,Skabies
+341,wajah,papula,merah,sedang,0,143,lokal_terbatas,0,0,0,Akne Vulgaris
+342,sela_jari,makula,merah,sedang,0,27,anular_melingkar,0,1,0,Tinea (Dermatofitosis)
+343,badan,vesikel,merah_kecoklatan,ringan,0,3,mengikuti_garis_saraf_dermatom,1,1,0,Herpes Zoster
+344,seluruh_tubuh,plak,normal_skin_tone,sedang,0,1,menyebar_meluas,0,1,0,Urtikaria
+345,badan,papula,merah_kecoklatan,ringan,0,2,simetris_bilateral,0,0,0,Folikulitis
+346,area_genital,vesikel,merah,berat,0,40,simetris_bilateral,0,0,0,Skabies
+347,tangan_kaki,skuama,merah_keperakan,sedang,1,166,simetris_bilateral,0,0,1,Psoriasis
+348,wajah,pustula,normal_skin_tone,tidak_ada,1,225,lokal_terbatas,0,0,0,Akne Vulgaris
+349,area_genital,papula,merah_kecoklatan,berat,1,9,simetris_bilateral,1,1,0,Skabies
+350,punggung,pustula,merah,sedang,1,12,lokal_terbatas,0,0,1,Folikulitis
+351,wajah,vesikel,merah,berat,1,13,mengikuti_garis_saraf_dermatom,0,0,0,Herpes Zoster
+352,lipatan_kulit,skuama,merah,berat,0,129,menyebar_meluas,0,1,1,Dermatitis Atopik
+353,badan,makula,putih_hipopigmentasi,tidak_ada,0,111,lokal_terbatas,0,1,0,Vitiligo
+354,badan,makula,putih_hipopigmentasi,tidak_ada,0,365,lokal_terbatas,0,0,0,Vitiligo
+355,lipatan_kulit,papula,merah,berat,0,27,menyebar_meluas,0,0,0,Skabies
+356,dada,vesikel,normal_skin_tone,berat,1,5,mengikuti_garis_saraf_dermatom,1,0,0,Herpes Zoster
+357,punggung,plak,merah,sedang,0,242,menyebar_meluas,0,0,0,Psoriasis
+358,tangan_kaki,papula,merah,berat,0,1,simetris_bilateral,0,1,0,Urtikaria
+359,area_genital,papula,putih_hipopigmentasi,tidak_ada,0,229,simetris_bilateral,0,0,0,Vitiligo
+360,wajah,papula,normal_skin_tone,ringan,0,104,simetris_bilateral,0,1,1,Akne Vulgaris
+361,badan,makula,merah,ringan,1,49,menyebar_meluas,0,0,0,Tinea (Dermatofitosis)
+362,area_genital,pustula,merah_keperakan,berat,1,28,lokal_terbatas,0,1,1,Skabies
+363,tangan_kaki,skuama,merah_keperakan,ringan,0,236,simetris_bilateral,0,1,0,Psoriasis
+364,sela_jari,papula,merah_kecoklatan,berat,0,17,menyebar_meluas,0,1,0,Skabies
+365,sela_jari,papula,normal_skin_tone,berat,0,1,menyebar_meluas,1,1,0,Urtikaria
+366,punggung,komedo,merah,tidak_ada,1,109,simetris_bilateral,0,1,0,Akne Vulgaris
+367,lipatan_kulit,skuama,merah_kecoklatan,sedang,1,3,menyebar_meluas,0,1,1,Dermatitis Atopik
+368,badan,papula,coklat_kehitaman,sedang,0,1,mengikuti_garis_saraf_dermatom,0,1,1,Dermatitis Kontak
+369,badan,plak,merah_keperakan,ringan,0,14,simetris_bilateral,0,0,0,Psoriasis
+370,kulit_kepala,makula,merah,sedang,0,35,anular_melingkar,0,0,0,Tinea (Dermatofitosis)
+371,badan,nodul,merah,tidak_ada,0,8,lokal_terbatas,0,0,0,Folikulitis
+372,punggung,vesikel,merah_kecoklatan,ringan,1,21,lokal_terbatas,1,1,0,Herpes Zoster
+373,tangan_kaki,makula,putih_hipopigmentasi,tidak_ada,0,365,simetris_bilateral,0,1,0,Vitiligo
+374,punggung,makula,merah_kecoklatan,tidak_ada,1,84,lokal_terbatas,0,1,1,Akne Vulgaris
+375,punggung,skuama,merah_kecoklatan,ringan,0,269,simetris_bilateral,0,1,1,Psoriasis
+376,wajah,makula,putih_hipopigmentasi,tidak_ada,0,365,simetris_bilateral,0,0,0,Vitiligo
+377,lipatan_kulit,makula,normal_skin_tone,sedang,1,4,simetris_bilateral,0,1,0,Dermatitis Kontak
+378,sela_jari,papula,merah,berat,0,15,menyebar_meluas,0,0,0,Skabies
+379,badan,papula,merah,sedang,0,3,menyebar_meluas,0,1,0,Urtikaria
+380,wajah,vesikel,merah,tidak_ada,0,7,lokal_terbatas,0,1,0,Dermatitis Kontak
+381,kulit_kepala,makula,merah,tidak_ada,0,6,lokal_terbatas,0,0,1,Tinea (Dermatofitosis)
+382,punggung,komedo,merah,ringan,0,99,lokal_terbatas,0,1,0,Akne Vulgaris
+383,punggung,vesikel,merah,berat,1,7,lokal_terbatas,0,0,0,Herpes Zoster
+384,wajah,papula,merah,berat,0,25,simetris_bilateral,0,1,1,Dermatitis Atopik
+385,lipatan_kulit,vesikel,merah_kecoklatan,berat,0,21,lokal_terbatas,0,1,1,Skabies
+386,punggung,papula,merah,berat,0,67,lokal_terbatas,0,0,1,Dermatitis Atopik
+387,area_genital,makula,putih_hipopigmentasi,tidak_ada,0,77,simetris_bilateral,0,0,0,Vitiligo
+388,badan,vesikel,merah,ringan,1,15,mengikuti_garis_saraf_dermatom,1,0,0,Herpes Zoster
+389,area_terbuka_terpapar_matahari,vesikel,merah_kecoklatan,berat,0,6,lokal_terbatas,0,1,0,Dermatitis Kontak
+390,lipatan_kulit,papula,merah,ringan,0,31,lokal_terbatas,0,1,0,Skabies
+391,punggung,pustula,merah_keperakan,tidak_ada,1,225,menyebar_meluas,1,0,0,Psoriasis
+392,tangan_kaki,nodul,merah_kecoklatan,sedang,1,4,lokal_terbatas,0,1,1,Dermatitis Kontak
+393,dada,pustula,merah,tidak_ada,0,132,anular_melingkar,0,0,0,Akne Vulgaris
+394,badan,nodul,merah,tidak_ada,1,13,simetris_bilateral,0,0,0,Folikulitis
+395,sela_jari,pustula,merah,ringan,0,16,lokal_terbatas,0,0,1,Folikulitis
+396,kulit_kepala,nodul,merah_kecoklatan,ringan,0,29,anular_melingkar,0,0,0,Tinea (Dermatofitosis)
+397,badan,pustula,merah,berat,1,14,mengikuti_garis_saraf_dermatom,1,0,1,Herpes Zoster
+398,kulit_kepala,skuama,merah,ringan,0,14,lokal_terbatas,1,0,0,Folikulitis
+399,tangan_kaki,plak,merah,sedang,1,1,lokal_terbatas,0,0,0,Dermatitis Kontak
+400,dada,plak,merah_keperakan,berat,0,243,lokal_terbatas,0,0,1,Psoriasis
+401,tangan_kaki,plak,merah_keperakan,ringan,1,252,mengikuti_garis_saraf_dermatom,0,0,1,Psoriasis
+402,badan,plak,merah,tidak_ada,0,165,simetris_bilateral,0,0,1,Psoriasis
+403,tangan_kaki,papula,merah_kecoklatan,berat,1,28,menyebar_meluas,0,1,0,Skabies
+404,badan,plak,normal_skin_tone,sedang,0,164,lokal_terbatas,0,0,1,Psoriasis
+405,area_genital,papula,merah,berat,0,18,lokal_terbatas,0,0,0,Skabies
+406,lipatan_kulit,plak,putih_hipopigmentasi,ringan,0,15,lokal_terbatas,0,1,0,Tinea (Dermatofitosis)
+407,kulit_kepala,makula,merah_kecoklatan,sedang,0,45,anular_melingkar,0,0,1,Tinea (Dermatofitosis)
+408,badan,komedo,merah,berat,0,3,menyebar_meluas,0,0,1,Urtikaria
+409,kulit_kepala,komedo,merah,ringan,1,122,lokal_terbatas,1,1,0,Akne Vulgaris
+410,badan,pustula,merah_keperakan,berat,0,12,lokal_terbatas,0,0,0,Folikulitis
+411,wajah,vesikel,merah,ringan,0,9,anular_melingkar,0,0,1,Herpes Zoster
+412,wajah,bula,merah,sedang,1,21,mengikuti_garis_saraf_dermatom,1,0,0,Herpes Zoster
+413,lipatan_kulit,papula,merah,berat,0,9,lokal_terbatas,0,1,0,Dermatitis Kontak
+414,seluruh_tubuh,makula,putih_hipopigmentasi,tidak_ada,0,365,anular_melingkar,0,0,1,Vitiligo
+415,wajah,makula,putih_hipopigmentasi,tidak_ada,0,365,lokal_terbatas,1,1,0,Vitiligo
+416,kulit_kepala,pustula,merah,sedang,0,1,menyebar_meluas,0,0,0,Folikulitis
+417,tangan_kaki,makula,putih_hipopigmentasi,tidak_ada,0,176,menyebar_meluas,0,0,0,Vitiligo
+418,wajah,papula,merah,berat,0,1,simetris_bilateral,0,1,0,Dermatitis Kontak
+419,tangan_kaki,vesikel,merah_kecoklatan,berat,0,1,lokal_terbatas,0,1,0,Dermatitis Kontak
+420,dada,bula,merah,berat,1,17,mengikuti_garis_saraf_dermatom,1,0,0,Herpes Zoster
